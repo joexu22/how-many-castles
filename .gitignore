@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.ttf
+*.woff*
+*.zip
+*.png
+*.jpg
+kit/
+out/

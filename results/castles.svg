@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="372" viewBox="0 0 1120 372" role="img" aria-labelledby="title desc">
+<title id="title">How many castles?</title>
+<desc id="desc">The same 64 seeds give 32 coarse layouts for a castle and two for a castle in snow. Each colored segment represents a group, with width proportional to the number of images.</desc>
+<defs>
+<pattern id="pair" patternUnits="userSpaceOnUse" width="22" height="26"><rect width="19" height="26" fill="#fbb45d"/></pattern>
+<g id="pine" fill="#213e54"><path d="M0 0h6v10h6v9h5v8h-5v4h6v8h-5v4h9v10H6v10H0V53h-16V43h9v-4h-5v-8h6v-4h-5v-8h5v-9h6z"/></g>
+</defs>
+<rect width="1120" height="372" fill="#102438"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#f8f3e7">
+<text x="40" y="50" font-size="16" letter-spacing="3" font-weight="bold" fill="#94dedf">NEURON.TTF   /   HARBOR 85</text>
+<text x="37" y="116" font-size="61" font-weight="bold" letter-spacing="-2">How many castles?</text>
+<text x="40" y="163" font-size="21">64 seeds per prompt. Each segment is one layout group.</text>
+<text x="40" y="222" font-size="23" font-weight="bold">a castle</text>
+<text x="744" y="222" font-size="22" text-anchor="end" fill="#fbb45d">32 groups × 2</text>
+<g transform="translate(40 236)"><rect width="704" height="26" fill="url(#pair)"/></g>
+<text x="40" y="303" font-size="23" font-weight="bold">a castle in snow</text>
+<text x="744" y="303" font-size="22" text-anchor="end" fill="#94dedf">2 groups × 32</text>
+<path fill="#94dedf" d="M40 317h349v26H40zM392 317h349v26H392z"/>
+</g>
+<g shape-rendering="crispEdges">
+<circle cx="975" cy="156" r="113" fill="#244960"/>
+<path fill="#477790" d="M785 300v-27h18v-16h13v-16h18v-14h13v-17h13v-17h12v-16h10v-12h9v17h15v16h12v13h10v20h14v22h83v-39h12v-20h10v-16h11v-20h11v-17h11v16h10v19h14v15h16v113z"/>
+<path fill="#f8f3e7" d="M948 129h53v151h-53zM892 185h48v111h-48zM1007 171h49v123h-49zM928 215h93v79h-93z"/>
+<path fill="#94dedf" d="M978 129h23v86h-23zM916 185h24v110h-24zM1031 171h25v124h-25zM940 235h67v56h-67z"/>
+<path fill="#fbb45d" d="M940 130v-9h6v-12h7V98h7V87h7V76h5V42h4v3h30v14h-30v17h6v11h7v11h7v11h7v12h6v9zM883 185v-9h7v-12h8v-11h8v-13h7v-11h6v11h7v13h8v11h8v12h7v9zM999 171v-9h6v-12h8v-11h7v-13h8v-11h6v11h8v13h7v11h8v12h6v9z"/>
+<path fill="#193249" d="M959 148h7v18h-7zM983 148h7v18h-7zM904 204h7v16h-7zM1019 188h7v16h-7zM959 295v-31h5v-7h6v-4h9v4h7v7h5v31z"/>
+<path fill="#f8f3e7" d="M852 70h5v5h-5zM894 102h6v6h-6zM1044 76h6v6h-6zM1078 121h4v4h-4zM827 157h6v6h-6zM804 92h4v4h-4zM860 138h4v4h-4zM1094 36h5v5h-5zM808 313h36v-13h46v-10h47v-7h59v7h51v10h43v11h30v61H808z"/>
+<path fill="#94dedf" d="M832 352h38v-12h43v-9h32v-9h26v-10h42v-8h37v8h-28v9h-26v10h-21v10h-20v12h-16v19H832z"/>
+<use href="#pine" x="865" y="248"/><use href="#pine" x="1082" y="262"/><use href="#pine" x="824" y="283"/>
+</g></svg>
